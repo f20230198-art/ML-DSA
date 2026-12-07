@@ -10,7 +10,7 @@ All the analysis, code and experiments are done. The corrected full-secret run (
 1. Rewrite the report prose in your own words (course rule: AI-generated text is not evaluated), then run Turnitin and get under 10%.
 2. Compile `report/latex/overleaf_upload/` on Overleaf (all 5 PNGs), check the glossary page and the page count (brief once said 20; currently ~17 docx).
 3. Final read-through of the abstract and the numbers.
-4. Seminar slides for Phase 3 (not started).
+4. Seminar slides for Phase 3: draft done 7 Dec 2026 (`report/seminar/Phase3_Seminar.pptx`, 17 slides with speaker notes; study guide `docs/SEMINAR_STUDY_GUIDE.md`). Left for the students: put the notes in your own words, agree who presents which slide, rehearse to time.
 5. Optional report edit: add one line that the -44 run *measured and confirmed* the whole-secret extrapolation (ask the user first; see 23 Nov LEARN entry).
 
 **Parked future work (not needed for the course):** the -65/-87 WP-T runs, the paper's Kao P2 section, outline restructure, and disclosure emails — see "11. Referee response" and "Parked / future work" below.
